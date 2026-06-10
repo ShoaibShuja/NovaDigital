@@ -20,7 +20,10 @@ export const PROCESS = [
 ];
 
 export const TESTIMONIALS = [
-  { avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=80", quote: "Nova translated an ambitious idea into a digital experience that finally feels like us. The work is sharp, thoughtful, and commercially effective.", name: "Sarah Mitchell", role: "Founder, Aether Habitat", accent: "#77f2ba" },
-  { avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80", quote: "Their team found the signal in a complex brief. Since launch, qualified inquiries are up and our team is proud to send people to the site.", name: "James Carter", role: "Marketing Director, North", accent: "#77f2ba" },
-  { avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=80", quote: "The rare partner that cares equally about the smallest interaction and the larger business outcome. Nova raised our standard.", name: "Olivia Bennett", role: "Co-founder, Morph Objects", accent: "#77f2ba" },
+  { avatar: sarahAvatar, quote: "Nova translated an ambitious idea into a digital experience that finally feels like us. The work is sharp, thoughtful, and commercially effective.", name: "Sarah Mitchell", role: "Founder, Aether Habitat", accent: "#77f2ba" },
+  { avatar: jamesAvatar, quote: "Their team found the signal in a complex brief. Since launch, qualified inquiries are up and our team is proud to send people to the site.", name: "James Carter", role: "Marketing Director, North", accent: "#77f2ba" },
+  { avatar: oliviaAvatar, quote: "The rare partner that cares equally about the smallest interaction and the larger business outcome. Nova raised our standard.", name: "Olivia Bennett", role: "Co-founder, Morph Objects", accent: "#77f2ba" },
 ];
+import jamesAvatar from "@/public/testimonial-james.webp";
+import oliviaAvatar from "@/public/testimonial-olivia.webp";
+import sarahAvatar from "@/public/testimonial-sarah.webp";

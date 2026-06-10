@@ -1,16 +1,5 @@
-"use client";
-
-import { usePathname } from "next/navigation";
-
-import { CursorAura, ScrollNavigator } from "@/components/interactive";
+import { DeferredCursor } from "@/components/interactive/deferred-cursor";
 
 export function SiteEffects() {
-  const pathname = usePathname();
-
-  return (
-    <>
-      {pathname === "/" ? <ScrollNavigator /> : null}
-      <CursorAura />
-    </>
-  );
+  return <DeferredCursor />;
 }

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  ArrowLeft,
   ArrowUpRight,
   AtSign,
   Camera,
@@ -11,7 +10,9 @@ import {
 } from "lucide-react";
 
 import { ContactForm } from "@/components/contact-form";
+import { SiteHeader } from "@/components/site-header";
 import { BrandLogo, SectionLabel } from "@/components/ui";
+import "./contact.css";
 
 export const metadata: Metadata = {
   title: "Contact | Nova Digital",
@@ -61,23 +62,7 @@ export default function ContactPage() {
         </div>
       </div>
 
-      <nav className="nav contact-nav container" aria-label="Contact page navigation">
-        <Link className="logo" href="/" aria-label="Nova Digital home">
-          <BrandLogo />
-        </Link>
-        <div className="nav-links">
-          <Link href="/#top">Home</Link>
-          <Link href="/#about">About</Link>
-          <Link href="/#services">Services</Link>
-          <Link href="/#work">Work</Link>
-          <Link href="/#process">Process</Link>
-          <Link href="/#insights">Insights</Link>
-          <Link href="/contact">Contact</Link>
-        </div>
-        <Link className="button button-small" href="/">
-          <ArrowLeft size={14} strokeWidth={1.5} aria-hidden="true" /> Back home
-        </Link>
-      </nav>
+      <SiteHeader activePage="contact" className="contact-nav" desktopAction="home" />
 
       <section className="contact-social container" aria-labelledby="social-heading">
         <div className="contact-section-heading">
@@ -139,11 +124,11 @@ export default function ContactPage() {
       </section>
 
       <footer className="footer contact-footer container">
-        <Link className="logo" href="/">
+        <Link className="logo" href="/" prefetch={false}>
           <BrandLogo />
         </Link>
         <p>&#169; 2026 Nova Digital. All rights reserved.</p>
-        <Link href="/" aria-label="Back to home">
+        <Link href="/" prefetch={false} aria-label="Back to home">
           Home <ArrowUpRight size={13} strokeWidth={1.5} aria-hidden="true" />
         </Link>
       </footer>

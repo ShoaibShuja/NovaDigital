@@ -1,16 +1,16 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
+import logoMark from "@/public/logo-mark.webp";
 
 export function BrandLogo() {
   return (
     <>
       <Image
         className="logo-mark"
-        src="/logo-mark.png"
+        src={logoMark}
         alt=""
-        width={640}
-        height={603}
         sizes="36px"
+        placeholder="blur"
       />
       <span className="logo-wordmark">
         NOVA <small>DIGITAL</small>

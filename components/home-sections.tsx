@@ -1,9 +1,8 @@
 import type { CSSProperties } from "react";
 
-import {
-  HeroArtifact,
-  SectionConnector,
-} from "@/components/interactive";
+import { HeroArtifact } from "@/components/interactive/hero-artifact";
+import { SectionConnector } from "@/components/interactive/section-connector";
+import { SiteHeader } from "@/components/site-header";
 import { Arrow, BrandLogo, SectionLabel, ServiceIcon } from "@/components/ui";
 import { TestimonialCarousel } from "@/components/ui/testimonial";
 import { PROCESS, PROJECTS, SERVICES, TESTIMONIALS } from "@/lib/constants";
@@ -25,25 +24,7 @@ export function SectionTransition({
 }
 
 export function Header() {
-  return (
-    <nav className="nav container" aria-label="Primary navigation">
-      <a className="logo" href="#top" aria-label="Nova Digital home">
-        <BrandLogo />
-      </a>
-      <div className="nav-links">
-        <a href="#top">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#work">Work</a>
-        <a href="#process">Process</a>
-        <a href="#insights">Insights</a>
-        <a href="/contact">Contact</a>
-      </div>
-      <a className="button button-small" href="/contact">
-        Start a project <Arrow />
-      </a>
-    </nav>
-  );
+  return <SiteHeader activePage="home" />;
 }
 
 export function HeroSection() {
@@ -177,7 +158,7 @@ export function ProjectsSection() {
             business forward.
           </h2>
         </div>
-        <a className="button button-small" href="/contact">
+        <a className="button button-small" href="/portfolio">
           View all work <Arrow />
         </a>
       </div>
@@ -259,13 +240,6 @@ export function TestimonialsSection() {
         items={TESTIMONIALS}
         autoplay
         autoplayMs={6000}
-        className="mt-13 rounded-none border border-[var(--line)] bg-[linear-gradient(140deg,rgba(119,242,186,.045),transparent)] p-0 shadow-none ring-0 backdrop-blur-none"
-        contentClassName="max-w-none"
-        cardClassName="min-h-[310px] px-14 py-12 max-sm:min-h-[380px] max-sm:px-10 max-sm:pb-24"
-        avatarClassName="h-18 w-18 border border-[var(--line-bright)] grayscale"
-        nameClassName="text-base font-medium text-[var(--text)]"
-        roleClassName="font-[family-name:var(--font-mono)] text-[8px] tracking-[.13em]"
-        quoteClassName="text-[15px] leading-8 text-[#c2cbc6] max-sm:text-[13px]"
       />
     </section>
   );

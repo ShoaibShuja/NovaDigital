@@ -10,11 +10,14 @@ import {
   TestimonialsSection,
   TrustSection,
 } from "@/components/home-sections";
+import { ScrollNavigator } from "@/components/interactive/scroll-navigator";
+import "./home.css";
 
 export default function Home() {
   return (
     <main id="page-content">
       <div className="noise" aria-hidden="true" />
+      <ScrollNavigator />
       <Header />
       <HeroSection />
       <TrustSection />
